@@ -1,0 +1,11 @@
+{
+  "name": "septena",
+  "version": "1.0.0",
+  "description": "Your Septena tasks in Gemini CLI. Read, add and work tasks; you accept the finished work.",
+  "mcpServers": {
+    "septena": {
+      "httpUrl": "https://api.septena.app/mcp"
+    }
+  },
+  "contextFileName": "SEPTENA.md"
+}

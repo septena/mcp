@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.septena/tasks",
+  "title": "Septena",
+  "description": "Tasks for you and your AI agents. Agents work your tasks; you accept the finished work.",
+  "version": "1.0.0",
+  "websiteUrl": "https://septena.app/agents",
+  "repository": {
+    "url": "https://github.com/septena/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.septena.app/mcp"
+    }
+  ]
+}
