@@ -18,12 +18,14 @@ Every tool works only on your own Septena data, and every tool carries MCP annot
 
 Setup steps for each client are on https://septena.app/agents.
 
-- Claude: add Septena from the connector directory, or add a custom connector with the URL above. See https://septena.app/agents.
-- ChatGPT: add a connector with the URL above. See https://septena.app/agents.
-- Claude Code: see https://septena.app/agents.
-- Codex: see https://septena.app/agents.
-- Gemini CLI: `gemini extensions install https://github.com/septena/mcp`, then `/mcp auth septena`. See https://septena.app/agents.
-- VS Code, Cursor and other MCP clients with OAuth: add the URL above. See https://septena.app/agents.
+- **Claude**: add Septena from [the connector directory](https://claude.ai/directory/septena), or add a custom connector with `https://api.septena.app/mcp`.
+- **ChatGPT**: add a custom MCP server with `https://api.septena.app/mcp` (OAuth).
+- **Claude Code**: `claude plugin install septena --marketplace septena/septena` (or `claude mcp add --transport http septena https://api.septena.app/mcp`), then `/mcp`.
+- **Codex**: `codex mcp add septena --url https://api.septena.app/mcp`
+- **Cursor**: open `cursor://anysphere.cursor-deeplink/mcp/install?name=septena&config=eyJ1cmwiOiJodHRwczovL2FwaS5zZXB0ZW5hLmFwcC9tY3AifQ%3D%3D`
+- **Gemini CLI**: `gemini extensions install https://github.com/septena/mcp`, then `/mcp auth septena`.
+- **VS Code**: `code --add-mcp '{"name":"septena","type":"http","url":"https://api.septena.app/mcp"}'`
+- **Other MCP clients with OAuth**: add `https://api.septena.app/mcp`. See https://septena.app/agents.
 
 ## For agents
 
